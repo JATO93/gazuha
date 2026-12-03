@@ -57,7 +57,8 @@
   /* 로고: 길쭉한 영문 워드마크 ZUHA + 작은 한글 이름 */
   .logo { display: flex; align-items: center; gap: 10px; color: var(--accent); }
   .logo .zuha { font-family: "Anton", Impact, "Arial Narrow", sans-serif; font-weight: 400; font-size: 34px; line-height: 1; letter-spacing: .03em; transform: scaleY(1.12); transform-origin: center; }
-  .logo .logo-img { width: auto; height: 30px; object-fit: contain; }
+  /* --lh: 로고 높이. 메뉴 줄 높이는 그대로 두고 로고만 위아래로 조금 넘치게 키울 수 있습니다 (content.js 의 logoH) */
+  .logo .logo-img { width: auto; height: var(--lh, 30px); margin-block: calc((30px - var(--lh, 30px)) / 2); object-fit: contain; }
   .logo .logo-sub { padding-left: 10px; border-left: 1px solid #ffffff55; font-size: 11px; font-weight: 700; line-height: 1.25; letter-spacing: .12em; color: #f4f4f2; white-space: pre-line; }
   .nav-links { display: flex; gap: 22px; font-size: 14px; color: #ddd; }
   .nav-links a:hover { color: #fff; }
@@ -831,7 +832,7 @@
     .arrow { display: none; }
     .nav { gap: 12px; }
     .logo .zuha { font-size: 28px; }
-    .logo .logo-img { height: 24px; }
+    .logo .logo-img { height: calc(var(--lh, 30px) * .8); margin-block: calc((24px - var(--lh, 30px) * .8) / 2); }
     .logo .logo-sub { display: none; }
     .nav-cta.ghost { display: none; }
     .nav-cta { margin-left: auto !important; }
@@ -1045,7 +1046,7 @@
 
   const navView = () => `
 <header class="nav" id="nav">
-  <a class="logo" href="#top" aria-label="${esc(C.brand)}">${C.logoImage ? `<img class="logo-img" src="${esc(C.logoImage)}" alt="${esc(C.logo)}">` : T("logo", "b", "zuha", "로고")}${T("logoSub", "span", "logo-sub", "로고 옆 글자", true)}</a>
+  <a class="logo" href="#top" aria-label="${esc(C.brand)}">${C.logoImage ? `<img class="logo-img" src="${esc(C.logoImage)}" alt="${esc(C.logo)}"${Number(C.logoH) ? ` style="--lh:${Number(C.logoH)}px"` : ""}>` : T("logo", "b", "zuha", "로고")}</a>
   <nav class="nav-links" id="nav-links">
     ${route() ? `<a href="#top">홈</a>` : ""}<a href="#preview">${esc(C.previews.title)}</a>${EDIT || !C.posts.hidden ? `<a href="#thoughts">${esc(C.posts.title)}</a>` : ""}${C.resources && !C.resources.hidden ? `<a href="#resources">${esc(C.resources.title)}</a>` : ""}<a href="#onsite">${esc(C.onsite.title)}</a><a href="#episodes">${esc(C.episodes.title)}</a>${C.launch ? `<a class="hot" href="#/launch">${esc(C.launch.navLabel)}</a>` : ""}<a class="m-only" href="#reviews">${esc(C.reviews.title)}</a><a class="m-only" href="#about">강사 소개</a>
   </nav>
