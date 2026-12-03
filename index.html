@@ -100,8 +100,9 @@
   .hero-img { container-type: size; }
   .hero-video { position: absolute; inset: 0; background: #000; opacity: 0; transition: opacity 1.4s ease; pointer-events: none; }
   .hero-video.on { opacity: 1; }
-  /* 유튜브는 소리 없는 자동 재생에 자막을 강제로 켭니다. 자막이 뜨는 영상 아래쪽 4분의 1을 화면 밖으로 밀어내 가립니다. */
-  .hero-video iframe { --h: calc(max(100cqh, 56.25cqw) * 1.34); position: absolute; top: 0; left: 50%; height: var(--h); width: calc(var(--h) * 16 / 9); transform: translateX(-50%); border: 0; }
+  /* 영상은 가로를 꽉 채우되 필요 이상으로 키우지 않습니다 (너무 키우면 칠판만 보이고 강사 얼굴이 화면 아래로 밀려납니다).
+     세로가 모자란 화면에서만 살짝 키워, 자막이 뜨는 맨 아래쪽을 화면 밖으로 밀어냅니다. */
+  .hero-video iframe { --h: max(118cqh, 56.25cqw); position: absolute; top: 0; left: 50%; height: var(--h); width: calc(var(--h) * 16 / 9); transform: translateX(-50%); border: 0; }
   .hero-ved { position: absolute; z-index: 7; right: var(--gutter); top: 136px; width: min(360px, 60vw); display: flex; flex-direction: column; gap: 6px; }
   .hero-ved .ed-inline { margin: 0; width: 100%; }
 
@@ -288,7 +289,7 @@
   .rc-side strong { font-size: clamp(22px, 1.9vw, 28px); font-weight: 900; letter-spacing: -0.045em; line-height: 1.2; color: #fff; }
   .rc-top + .rc-pull { margin-top: 18px; padding-top: 16px; border-top: 1px solid #242424; font-size: 15px; font-weight: 500; line-height: 1.7; color: #a9a9a6; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
   .rv-box .rc-top { margin: 14px 0 28px; padding-bottom: 26px; border-bottom: 1px solid #2a2a2a; }
-  .rv-box .rc-title { font-size: clamp(24px, 3vw, 34px); }
+  .rv-box .rc-title { font-size: clamp(24px, 2.2vw, 40px); }
   .rv-box .rc-side strong { font-size: clamp(26px, 3vw, 36px); }
   @media (max-width: 760px) {
     .rc-top { flex-direction: column-reverse; gap: 16px; }
@@ -313,12 +314,12 @@
   .rc[data-review]:hover .rc-more i { transform: translateX(4px); }
   #rvpop { display: none; position: fixed; inset: 0; z-index: 96; background: #000d; place-items: center; padding: 20px; overflow-y: auto; }
   #rvpop.on { display: grid; }
-  .rv-box { width: min(720px, 100%); padding: clamp(28px, 5vw, 52px); }
+  .fp-box.rv-box { width: min(100%, clamp(720px, 60vw, 1080px)); padding: clamp(28px, 4vw, 64px); }
   .rv-box .rc-score { margin-top: 14px; padding-bottom: 22px; margin-bottom: 26px; }
   .rv-box .rc-score strong { font-size: clamp(34px, 5vw, 48px); }
   .rv-box .rc-score span { font-size: 18px; }
   .rv-box .rc-q { margin-top: 14px; }
-  .rv-box .rc-body p { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.95; color: #d9d9d6; }
+  .rv-box .rc-body p { font-size: clamp(17px, 1.1vw, 21px); line-height: 1.95; color: #d9d9d6; }
   .rv-box .rc-body p + p { margin-top: 18px; }
   .rv-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 34px; padding-top: 22px; border-top: 1px solid #2a2a2a; }
   .rv-foot .rc-who { margin-top: 0; font-size: 15px; }
