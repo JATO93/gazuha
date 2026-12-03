@@ -29,7 +29,8 @@
     --accent: #e50914;      /* 편집 모드의 "포인트 색"에서 바꿉니다 */
     --accent-ink: #ffffff;
     --hero-shift: 17;
-    --gutter: clamp(20px, 4vw, 60px);
+    /* 넓은 화면에서는 내용 폭을 1440px 로 묶고, 남는 만큼 좌우 여백으로 돌립니다 (배경 사진은 끝까지 채움) */
+    --gutter: max(clamp(20px, 4vw, 60px), calc((100vw - 1440px) / 2));
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
