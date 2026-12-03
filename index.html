@@ -268,7 +268,7 @@
   .postpage .pn + .btns { margin-top: 36px; }
 
   /* 후기 */
-  .rc-grid { columns: 3; column-gap: 16px; padding: 0 var(--gutter); margin-top: 20px; }
+  .rc-grid { columns: 2; column-gap: 16px; padding: 0 var(--gutter); margin-top: 20px; }
   .lp-sec .rc-grid { padding: 0; margin-top: 28px; }
   .rc {
     position: relative; break-inside: avoid; margin-bottom: 16px;
@@ -279,6 +279,22 @@
   .rc-score span { font-size: 16px; font-weight: 600; color: #8f8f8c; letter-spacing: -0.02em; }
   .rc-score i { font-style: normal; font-size: 20px; font-weight: 700; color: var(--accent); }
   .rc-score strong { font-size: 32px; font-weight: 900; letter-spacing: -0.045em; line-height: 1.15; color: #fff; }
+  .rc-top { display: flex; align-items: stretch; justify-content: space-between; gap: 22px; }
+  .rc-title { flex: 1; min-width: 0; font-size: clamp(21px, 1.75vw, 26px); font-weight: 800; line-height: 1.4; letter-spacing: -0.035em; color: #fff; word-break: keep-all; white-space: pre-line; }
+  .rc-title::before { content: "“"; display: block; height: 26px; margin-bottom: 6px; font-family: Georgia, serif; font-size: 52px; line-height: 1; color: var(--accent); }
+  .rc-side { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 2px; padding-left: 22px; border-left: 1px solid #2a2a2a; text-align: right; white-space: nowrap; }
+  .rc-side span { font-size: 14px; font-weight: 600; color: #8f8f8c; letter-spacing: -0.02em; }
+  .rc-side i { font-style: normal; font-size: 16px; font-weight: 700; line-height: 1.1; color: var(--accent); }
+  .rc-side strong { font-size: clamp(22px, 1.9vw, 28px); font-weight: 900; letter-spacing: -0.045em; line-height: 1.2; color: #fff; }
+  .rc-top + .rc-pull { margin-top: 18px; padding-top: 16px; border-top: 1px solid #242424; font-size: 15px; font-weight: 500; line-height: 1.7; color: #a9a9a6; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .rv-box .rc-top { margin: 14px 0 28px; padding-bottom: 26px; border-bottom: 1px solid #2a2a2a; }
+  .rv-box .rc-title { font-size: clamp(24px, 3vw, 34px); }
+  .rv-box .rc-side strong { font-size: clamp(26px, 3vw, 36px); }
+  @media (max-width: 760px) {
+    .rc-top { flex-direction: column-reverse; gap: 16px; }
+    .rc-side { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 8px; padding: 0 0 14px; border-left: 0; border-bottom: 1px solid #2a2a2a; }
+    .rc-side i { transform: rotate(-90deg); }
+  }
   .rc-q { display: block; height: 34px; margin-bottom: 8px; font-family: Georgia, serif; font-size: 64px; line-height: 1; color: var(--accent); }
   .rc-body p { font-size: 16px; line-height: 1.8; letter-spacing: -0.01em; color: #b4b4b1; word-break: keep-all; }
   .rc-body p + p { margin-top: 12px; }
@@ -314,7 +330,6 @@
   .rc .rfull { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #3a3a3a; font-size: 14px; white-space: pre-line; }
   .rc .rfull::before { content: "팝업 본문"; display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; color: var(--accent); }
   .rc .rwho { display: block; margin-top: 14px; font-size: 14px; color: var(--dim); }
-  @media (max-width: 1100px) { .rc-grid { columns: 2; } }
 
   /* ───── 현장 강의 ───── */
   /* 위: 건물 사진 위에 안내와 버튼 / 아래: 반 시간표 */
@@ -903,7 +918,7 @@
 </head>
 <body>
 
-<div id="app"><div style="max-width:760px;margin:0 auto;padding:40px 20px;line-height:1.7"><h1>강주하 국어 · 수능 국어 강사 강주하</h1><h2>평가원의 신호 시그널</h2><p>평가원이 국어 문제를 출제할 때, 기준은 있을까요? 기준 없이 마냥 푸는 기출은 의미가 없습니다. 출제되는 시작점인 교육과정부터 알아야 어떤 문제라도 풀어낼 수 있습니다.</p><h2>강사 소개 · 강주하</h2><ul><li>학력: 연세대학교 서울캠퍼스 국어국문학과</li><li>출강 학원: 現) 예섬학원 목동관 現) 강남대성학원 現) 대성학원 본원</li><li>이전 출강: 전) 강남하이퍼 의대관 전) 강남하이퍼 목동관 전) 이투스 기숙학원</li><li>집필: 전) 이투스 대치동S 모의고사 단독 해설 및 집필</li></ul><p>답은 언제나 지문 안에 있습니다. 찾는 순서만 배우면 됩니다.</p><h2>연간 커리큘럼</h2><p>2028학년도 대비 · 대성마이맥 인강 커리큘럼</p><ul><li><b>시그널 · 입문</b> (12월 개강) 평가원의 신호를 받다. 교과서와 평가원을 잇는 첫 강의로, 먼저 배우면 좋을 4개의 교과 성취 기준을 확립합니다. 문학 읽기 기본 태도(시, 소설)와 독서 읽기 기본 태도(문장, 문단, 글). 12강 · 8시간, 완강 상태로 런칭.</li><li><b>신드롬 · 기출 분석</b> (1월 ~ 3월 학평) 논리가 본능이 되는 현상. 교과서와 평가원을 본격적으로 잇는 강의입니다. 문학 5개 갈래(현대시, 고전시가, 수필, 현대소설, 고전소설)와 독서 4개 영역(사회, 기술, 인문, 과학)의 읽기 방법을 확립합니다. 문학 20강 · 독서 16강 · 화법과 언어 16강.</li><li><b>포커스 · 약점 보완 / 심화 적용</b> (3월 학평 ~ 6월 모평) 테마별로, 집중 공략하다. 약한 부분을 테마별로 집중 공략하고, 신드롬에서 배운 내용을 어려운 문항에 적용해 봅니다.</li><li><b>E싱크 · EBS 연계</b> (6월 모평 ~ 9월 모평) EBS를 평가원의 시선으로 학습하다. 당해 EBS 연계 지문을 수능식으로 해석해 연습합니다.</li><li><b>피스메이커 · 파이널 총 정리</b> (9월 모평 ~ 수능) 수능 국어, 평화를 위해. 당해 평가원 출제 트렌드(6, 9월 기반)를 기준으로 다시 봐야 할 중요 기출과 꼭 봐야 할 연계 작품을 학습합니다. 평가원 읽기 행동 강령과 시험장에서의 행동 강령 총 정리.</li><li><b>EBS EASY · EBS 연계</b> (3월 학평 이후부터) 당해 연계 지문을 하나하나 모두 다룹니다. 기출의 관점으로 EBS를 읽고, 어떤 선지가 나올지까지 예측합니다.</li><li><b>하이재커 · 압축 특강</b> (특강) 점수를 끌어올리는 가장 빠른 길. 복잡한 우회로 없이 핵심 논리만 압축해 점수를 빠르게 끌어올리는 강의입니다.</li><li><b>실전 모의고사 · 이감 / 상상</b> (6월 모평 이후) 평가원의 시각으로 실전 모의고사를 바라봅니다. 중요 지문의 지문 사고, 문제 풀이, 선지 판단 방식과 시험장에서의 행동 강령을 학습합니다.</li></ul><h2>현장 강의 커리큘럼</h2><p>예섬 목동관 현장 강의 커리큘럼 · 일정은 상황에 따라 달라질 수 있습니다</p><ul><li><b>신드롬 · 기출 분석</b> (12월 말 ~ 2월 (9주)) 논리가 본능이 되는 현상. 교과서와 평가원을 본격적으로 잇는 강의입니다. 문학 5개 갈래(현대시, 고전시가, 수필, 현대소설, 고전소설)와 독서 4개 영역(사회, 기술, 인문, 과학)의 읽기 방법을 확립합니다.</li><li><b>포커스 · 약점 보완 / 심화 적용</b> (3월 (5주)) 테마별로, 집중 공략하다. 약한 부분들을 테마별로 집중 공략하고, 신드롬에서 배운 내용을 어려운 문항에 적용해 봅니다. 4월과 5월 사이는 내신 휴강입니다.</li><li><b>포커스 · 약점 보완 / 심화 적용</b> (5월 ~ 6월 모평 (5주)) 내신 휴강 뒤 6월 모평까지 이어지는 포커스입니다. 약한 부분들을 테마별로 집중 공략합니다. 6월과 7월 사이는 내신 휴강입니다.</li><li><b>E싱크 · EBS 연계</b> (7월 중순 ~ 9월 모평 (8주)) EBS를 평가원의 시선으로 학습하다. 당해 EBS 연계 지문들을 수능식으로 해석하여 연습하는 강의입니다. 평가원 읽기 기준을 학습하면서 수능특강, 수능완성에 나온 작품들과 출제 포인트를 함께 익힙니다.</li><li><b>피스메이커 · 파이널 총 정리</b> (9월 초 ~ 수능 (8주)) 수능 당일의 떨림을 평온함으로 바꿀 수 있도록. 당해 평가원 출제 트렌드(6, 9월 기반)를 기준으로 다시 봐야 할 중요 기출과 꼭 봐야 할 연계 작품들을 학습합니다.</li><li><b>EBS EASY · EBS 연계 교재</b> (3월 학평 이후부터) EBS 작품을 기출의 관점으로. 당해 연계 지문들을 하나하나 모두 다루는 교재입니다. 단순 작품 해석에 멈추지 않고 어떤 선지가 나올지까지 예측합니다.</li><li><b>실전 모의고사 · 이감 (오프라인) / 강K</b> (실전 모의고사) 평가원의 시각으로 실전 모의고사를 바라봅니다. 중요 지문의 지문 사고, 문제 풀이, 선지 판단 방식과 시험장에서의 행동 강령을 학습합니다.</li></ul><h2>현장 강의 · 예섬 목동관</h2><p>목동에서 직접 듣는 강주하 국어. 신청서를 남기시면 데스크에서 확인 후 연락드립니다.</p><p>서울 양천구 오목로 336 협성빌딩 B동 4 · 5층 · 0507-1441-8822</p><ul><li>수요일 저녁반 오후 6:30 ~ 10:00 · 12월 30일(수) 개강</li><li>토요일 오전반 오전 8:40 ~ 12:10 · 12월 26일(토) 개강</li></ul><h2>수강생 후기</h2><ul><li><b>문학 7개 오답 → 만점</b> 작년 수능에서 문학을 7개나 틀렸던 제가 올해 문학 만점을 받을 수 있었던 것은 단순히 문제를 많이 풀었기 때문이 아니라, 선생님 덕분에 문학 작품을 읽고 이해하는 방식 자체를 바꿀 수 있었기 때문이라고 생각합니다 — 육○○ 학생</li><li><b>4등급 → 1등급</b> 전 작수에서 4등급에 겨우 걸쳤었는데 올해는 언매 93점으로 1등급 마무리했습니다. … 읽는 방식이나 선지 보는 방식이나 쌤 만나고 처음 배웠는데 신기했고 또 너무 유익했어요. — 노○○ 학생</li><li><b>수능 61점 → 89점</b> 실제로 25학년도 수능 68점, 26학년도 수능 61점, 27학년도 9월 모의평가 64점에서 이번 27학년도 수능 89점까지 올랐습니다. … 적어도 국어를 대하는 방식 자체를 바꿔 주신 건 선생님이라고 생각합니다. — 채○○ 학생</li><li><b>6모 백분위 98 · 9모 99</b> 지금까지 들은 강사분들은 본인만의 특정한 스킬을 중요하게 생각하고 그걸 중심으로 가르치셨는데, 선생님의 수업은 비결이 아닌 글을 읽는 방법 자체와 본질에 대해 설명해주셨으니까요. — 김○○ 학생</li><li><b>백분위 77 → 언매 90점</b> 딱 첫 수업부터 현대시를 화자, 시선, 인식 이렇게 3가지로 칠판에 필기해주시는 거 보고 반년동안 열심히 들어야겠다 다짐했던 것 같아요! … 문학에서 빠르게 다 맞을 수 있어서 독서에서 시간 확보가 많이 됐던 것 같습니다!! — 이○○ 학생</li><li><b>문학 20분 컷</b> 저는 작년에 문학을 정말 감으로 풀었고 그래서 오답하는데도 어떤부분이 틀렸는지, 어떻게 고쳐나가야하는지가 정말 막막했는데 그 부분을 해결할 수 있었어요 … 늘 선지 두개중에 고민하던 시간이 길었던 제가 선지 치는 시간을 훅 줄일 수 있었던것 같아요!!! — 홍○○ 학생</li><li><b>화작 97점 · 1등급</b> 선생님 수업덕분에 올해 수능 국어(화작)에서 97점으로 1등급을 받았습니다! … 아무리 어려운 문학 문제가 나와도 선생님께서 알려주신 접근법으로 수월하게 풀 수 있었습니다. — 김○○ 학생</li><li><b>수능 98점</b> 잡다한 방법 없이 틀이 갖추어져 있으니 난이도가 어떻게 나오든 흔들리지 않고 읽고 푸는 게 가능했습니다. — 최○○ 학생</li><li><b></b> 신드롬에서 배웠던 접근 방법(?)을 피스메이커까지 거의 똑같이 일관적이게 해주셔서 좋았어요! … 선생님 말씀대로 갈 수록 사고과정 비교할 때 형광펜 치는 수가 줄어드는 게 몸소 느껴졌어요! — 김○○ 학생</li><li><b></b> 다들 국어는 집을 팔아도 안된다 이런말이 있잖아요! … 진짜 전~~혀 아니라는걸 진짜 선생님 수업 들으면 알 수 있을거에요!! — 김○○ 학생</li></ul></div></div>
+<div id="app"><div style="max-width:760px;margin:0 auto;padding:40px 20px;line-height:1.7"><h1>강주하 국어 · 수능 국어 강사 강주하</h1><h2>평가원의 신호 시그널</h2><p>평가원이 국어 문제를 출제할 때, 기준은 있을까요? 기준 없이 마냥 푸는 기출은 의미가 없습니다. 출제되는 시작점인 교육과정부터 알아야 어떤 문제라도 풀어낼 수 있습니다.</p><h2>강사 소개 · 강주하</h2><ul><li>학력: 연세대학교 서울캠퍼스 국어국문학과</li><li>출강 학원: 現) 예섬학원 목동관 現) 강남대성학원 現) 대성학원 본원</li><li>이전 출강: 전) 강남하이퍼 의대관 전) 강남하이퍼 목동관 전) 이투스 기숙학원</li><li>집필: 전) 이투스 대치동S 모의고사 단독 해설 및 집필</li></ul><p>답은 언제나 지문 안에 있습니다. 찾는 순서만 배우면 됩니다.</p><h2>연간 커리큘럼</h2><p>2028학년도 대비 · 대성마이맥 인강 커리큘럼</p><ul><li><b>시그널 · 입문</b> (12월 개강) 평가원의 신호를 받다. 교과서와 평가원을 잇는 첫 강의로, 먼저 배우면 좋을 4개의 교과 성취 기준을 확립합니다. 문학 읽기 기본 태도(시, 소설)와 독서 읽기 기본 태도(문장, 문단, 글). 12강 · 8시간, 완강 상태로 런칭.</li><li><b>신드롬 · 기출 분석</b> (1월 ~ 3월 학평) 논리가 본능이 되는 현상. 교과서와 평가원을 본격적으로 잇는 강의입니다. 문학 5개 갈래(현대시, 고전시가, 수필, 현대소설, 고전소설)와 독서 4개 영역(사회, 기술, 인문, 과학)의 읽기 방법을 확립합니다. 문학 20강 · 독서 16강 · 화법과 언어 16강.</li><li><b>포커스 · 약점 보완 / 심화 적용</b> (3월 학평 ~ 6월 모평) 테마별로, 집중 공략하다. 약한 부분을 테마별로 집중 공략하고, 신드롬에서 배운 내용을 어려운 문항에 적용해 봅니다.</li><li><b>E싱크 · EBS 연계</b> (6월 모평 ~ 9월 모평) EBS를 평가원의 시선으로 학습하다. 당해 EBS 연계 지문을 수능식으로 해석해 연습합니다.</li><li><b>피스메이커 · 파이널 총 정리</b> (9월 모평 ~ 수능) 수능 국어, 평화를 위해. 당해 평가원 출제 트렌드(6, 9월 기반)를 기준으로 다시 봐야 할 중요 기출과 꼭 봐야 할 연계 작품을 학습합니다. 평가원 읽기 행동 강령과 시험장에서의 행동 강령 총 정리.</li><li><b>EBS EASY · EBS 연계</b> (3월 학평 이후부터) 당해 연계 지문을 하나하나 모두 다룹니다. 기출의 관점으로 EBS를 읽고, 어떤 선지가 나올지까지 예측합니다.</li><li><b>하이재커 · 압축 특강</b> (특강) 점수를 끌어올리는 가장 빠른 길. 복잡한 우회로 없이 핵심 논리만 압축해 점수를 빠르게 끌어올리는 강의입니다.</li><li><b>실전 모의고사 · 이감 / 상상</b> (6월 모평 이후) 평가원의 시각으로 실전 모의고사를 바라봅니다. 중요 지문의 지문 사고, 문제 풀이, 선지 판단 방식과 시험장에서의 행동 강령을 학습합니다.</li></ul><h2>현장 강의 커리큘럼</h2><p>예섬 목동관 현장 강의 커리큘럼 · 일정은 상황에 따라 달라질 수 있습니다</p><ul><li><b>신드롬 · 기출 분석</b> (12월 말 ~ 2월 (9주)) 논리가 본능이 되는 현상. 교과서와 평가원을 본격적으로 잇는 강의입니다. 문학 5개 갈래(현대시, 고전시가, 수필, 현대소설, 고전소설)와 독서 4개 영역(사회, 기술, 인문, 과학)의 읽기 방법을 확립합니다.</li><li><b>포커스 · 약점 보완 / 심화 적용</b> (3월 (5주)) 테마별로, 집중 공략하다. 약한 부분들을 테마별로 집중 공략하고, 신드롬에서 배운 내용을 어려운 문항에 적용해 봅니다. 4월과 5월 사이는 내신 휴강입니다.</li><li><b>포커스 · 약점 보완 / 심화 적용</b> (5월 ~ 6월 모평 (5주)) 내신 휴강 뒤 6월 모평까지 이어지는 포커스입니다. 약한 부분들을 테마별로 집중 공략합니다. 6월과 7월 사이는 내신 휴강입니다.</li><li><b>E싱크 · EBS 연계</b> (7월 중순 ~ 9월 모평 (8주)) EBS를 평가원의 시선으로 학습하다. 당해 EBS 연계 지문들을 수능식으로 해석하여 연습하는 강의입니다. 평가원 읽기 기준을 학습하면서 수능특강, 수능완성에 나온 작품들과 출제 포인트를 함께 익힙니다.</li><li><b>피스메이커 · 파이널 총 정리</b> (9월 초 ~ 수능 (8주)) 수능 당일의 떨림을 평온함으로 바꿀 수 있도록. 당해 평가원 출제 트렌드(6, 9월 기반)를 기준으로 다시 봐야 할 중요 기출과 꼭 봐야 할 연계 작품들을 학습합니다.</li><li><b>EBS EASY · EBS 연계 교재</b> (3월 학평 이후부터) EBS 작품을 기출의 관점으로. 당해 연계 지문들을 하나하나 모두 다루는 교재입니다. 단순 작품 해석에 멈추지 않고 어떤 선지가 나올지까지 예측합니다.</li><li><b>실전 모의고사 · 이감 (오프라인) / 강K</b> (실전 모의고사) 평가원의 시각으로 실전 모의고사를 바라봅니다. 중요 지문의 지문 사고, 문제 풀이, 선지 판단 방식과 시험장에서의 행동 강령을 학습합니다.</li></ul><h2>현장 강의 · 예섬 목동관</h2><p>목동에서 직접 듣는 강주하 국어. 신청서를 남기시면 데스크에서 확인 후 연락드립니다.</p><p>서울 양천구 오목로 336 협성빌딩 B동 4 · 5층 · 0507-1441-8822</p><ul><li>수요일 저녁반 오후 6:30 ~ 10:00 · 12월 30일(수) 개강</li><li>토요일 오전반 오전 8:40 ~ 12:10 · 12월 26일(토) 개강</li></ul><h2>수강생 후기</h2><ul><li><b>문학 7개 오답 → 만점</b> 작년 수능에서 문학을 7개나 틀렸던 제가 올해 문학 만점을 받을 수 있었던 것은 단순히 문제를 많이 풀었기 때문이 아니라, 선생님 덕분에 문학 작품을 읽고 이해하는 방식 자체를 바꿀 수 있었기 때문이라고 생각합니다 — 육○○ 학생</li><li><b>4등급 → 1등급</b> 전 작수에서 4등급에 겨우 걸쳤었는데 올해는 언매 93점으로 1등급 마무리했습니다. … 읽는 방식이나 선지 보는 방식이나 쌤 만나고 처음 배웠는데 신기했고 또 너무 유익했어요. — 노○○ 학생</li><li><b>수능 61점 → 89점</b> 실제로 25학년도 수능 68점, 26학년도 수능 61점, 27학년도 9월 모의평가 64점에서 이번 27학년도 수능 89점까지 올랐습니다. … 적어도 국어를 대하는 방식 자체를 바꿔 주신 건 선생님이라고 생각합니다. — 채○○ 학생</li><li><b>6모 백분위 98 → 9모 99</b> 지금까지 들은 강사분들은 본인만의 특정한 스킬을 중요하게 생각하고 그걸 중심으로 가르치셨는데, 선생님의 수업은 비결이 아닌 글을 읽는 방법 자체와 본질에 대해 설명해주셨으니까요. — 김○○ 학생</li><li><b>백분위 77 → 언매 90점</b> 딱 첫 수업부터 현대시를 화자, 시선, 인식 이렇게 3가지로 칠판에 필기해주시는 거 보고 반년동안 열심히 들어야겠다 다짐했던 것 같아요! … 문학에서 빠르게 다 맞을 수 있어서 독서에서 시간 확보가 많이 됐던 것 같습니다!! — 이○○ 학생</li><li><b>문학 20분 컷</b> 저는 작년에 문학을 정말 감으로 풀었고 그래서 오답하는데도 어떤부분이 틀렸는지, 어떻게 고쳐나가야하는지가 정말 막막했는데 그 부분을 해결할 수 있었어요 … 늘 선지 두개중에 고민하던 시간이 길었던 제가 선지 치는 시간을 훅 줄일 수 있었던것 같아요!!! — 홍○○ 학생</li><li><b>9모 4등급 → 수능 97점</b> 선생님 수업덕분에 올해 수능 국어(화작)에서 97점으로 1등급을 받았습니다! … 아무리 어려운 문학 문제가 나와도 선생님께서 알려주신 접근법으로 수월하게 풀 수 있었습니다. — 김○○ 학생</li><li><b>수능 98점</b> 잡다한 방법 없이 틀이 갖추어져 있으니 난이도가 어떻게 나오든 흔들리지 않고 읽고 푸는 게 가능했습니다. — 최○○ 학생</li><li><b></b> 신드롬에서 배웠던 접근 방법(?)을 피스메이커까지 거의 똑같이 일관적이게 해주셔서 좋았어요! … 선생님 말씀대로 갈 수록 사고과정 비교할 때 형광펜 치는 수가 줄어드는 게 몸소 느껴졌어요! — 김○○ 학생</li><li><b></b> 다들 국어는 집을 팔아도 안된다 이런말이 있잖아요! … 진짜 전~~혀 아니라는걸 진짜 선생님 수업 들으면 알 수 있을거에요!! — 김○○ 학생</li></ul></div></div>
 
 <button id="edfab" type="button">편집</button>
 <div id="edbar">
@@ -959,7 +974,7 @@
     "launch.stages": () => ({ num: "00", name: "단계 이름", key: "핵심어", desc: "설명" }),
     "previews.items": () => ({ image: "", title: "새 영상", sub: "", time: "", tag: "", link: "", desc: "" }),
     "posts.items": () => ({ id: "p" + Date.now(), date: new Date().toISOString().slice(0, 10).replaceAll("-", "."), title: "새 글", summary: "한 줄 요약", image: "", body: "내용을 입력하세요." }),
-    "reviews.items": () => ({ head: "", text: "후기 내용", mark: "", full: "", who: "이름 · 학년" }),
+    "reviews.items": () => ({ quote: "", head: "", text: "후기 내용", mark: "", full: "", who: "이름 · 학년" }),
     "onsite.classes": () => ({ name: "반 이름", time: "요일 · 시간", target: "대상 학년" }),
     "episodes.items": () => ({ no: "+", image: "", title: "강좌 이름 · 성격", time: "시기", desc: "설명", start: "", end: "" }),
     "episodesOnsite.items": () => ({ no: "+", image: "", title: "강좌 이름 · 성격", time: "시기", desc: "설명", start: "", end: "" }),
@@ -1237,9 +1252,16 @@
   }
   const reviewParts = r => String(r.text || "").split(/\s*…\s*/).filter(Boolean);
   const reviewWho = r => { const who = String(r.who || ""); return `<div class="rc-who"><b aria-hidden="true">${esc(who.slice(0, 1))}</b>${esc(who)}</div>`; };
+  // 카드 맨 위: 왼쪽에 학생이 쓴 한마디(quote), 오른쪽에 점수 변화(head)
+  function reviewTop(r) {
+    const [a, b] = String(r.head || "").split("→").map(s => s.trim());
+    const side = !a ? "" : `<div class="rc-side">${b ? `<span>${esc(a)}</span><i aria-hidden="true">↓</i><strong>${esc(b)}</strong>` : `<strong>${esc(a)}</strong>`}</div>`;
+    return `<div class="rc-top"><h3 class="rc-title">${esc(r.quote)}</h3>${side}</div>`;
+  }
   function reviewCard(r, i) {
-    const pull = r.mark || reviewParts(r)[0] || "";
-    return `<article class="rc" data-review="${i}" role="button" tabindex="0" aria-label="${esc(r.who || "")} 후기 전체 보기">${reviewHead(r)}<p class="rc-pull">${esc(pull)}</p><div class="rc-foot">${reviewWho(r)}<span class="rc-more">전체 보기 <i aria-hidden="true">→</i></span></div></article>`;
+    // 한마디 제목이 있으면 그 아래에는 원문의 첫머리를 그대로 보여 줍니다 (넘치는 부분은 말줄임)
+    const pull = r.quote && r.full ? String(r.full).replace(/\n+/g, " ") : r.mark || reviewParts(r)[0] || "";
+    return `<article class="rc" data-review="${i}" role="button" tabindex="0" aria-label="${esc(r.who || "")} 후기 전체 보기">${r.quote ? reviewTop(r) : reviewHead(r)}<p class="rc-pull">${esc(pull)}</p><div class="rc-foot">${reviewWho(r)}<span class="rc-more">전체 보기 <i aria-hidden="true">→</i></span></div></article>`;
   }
   function reviewFull(i) {
     const items = C.reviews.items, r = items[i];
@@ -1248,7 +1270,7 @@
     const body = (r.full ? String(r.full).split(/\n+/).filter(s => s.trim()) : reviewParts(r)).map(s => { let e = esc(s); if (m && e.includes(m)) e = e.replace(m, `<mark>${m}</mark>`); return `<p>${e}</p>`; }).join("");
     return `<button type="button" class="fp-x" data-rv-close aria-label="닫기">✕</button>
       <span class="eyebrow">${esc(C.reviews.title)}</span>
-      ${reviewHead(r)}
+      ${r.quote ? reviewTop(r) : reviewHead(r)}
       <div class="rc-body" id="rv-title">${body}</div>
       <div class="rv-foot">${reviewWho(r)}
         <div class="cd-nav"><button type="button" data-rv-go="${(i - 1 + items.length) % items.length}" aria-label="이전 후기">←</button><span>${i + 1} / ${items.length}</span><button type="button" data-rv-go="${(i + 1) % items.length}" aria-label="다음 후기">→</button></div>
@@ -1383,7 +1405,8 @@
     <div class="rc-grid">
       ${EDIT ? each("reviews.items", (p, i) => `
       <article class="rc">${CTL("reviews.items", i)}
-        ${T(`${p}.head`, "b", "rhead", "한 줄 결과 (선택 · 예: 4등급 → 1등급)")}
+        ${T(`${p}.quote`, "b", "rhead", "제목으로 쓸 한마디 (학생이 쓴 문장 그대로)", true)}
+        ${T(`${p}.head`, "b", "rhead", "점수 변화 (선택 · 예: 4등급 → 1등급)")}
         ${T(`${p}.text`, "p", "rtext", "후기 내용", true)}
         ${T(`${p}.mark`, "span", "rmark", "본문 중 밝게 보일 부분")}
         ${T(`${p}.full`, "p", "rtext rfull", "팝업에 나올 긴 본문 (줄바꿈으로 문단 구분 · 비우면 위 내용이 나옵니다)", true)}
