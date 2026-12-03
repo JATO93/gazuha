@@ -356,7 +356,8 @@ window.CONTENT = {
     "btn1": "신청서 작성하기",
     "btn2": "전화 문의",
     "image": "images/onsite-v3-b.webp",
-    "imageNote": "참고 이미지"
+    "imageNote": "참고 이미지",
+    "map": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%96%91%EC%B2%9C%EA%B5%AC%20%EC%98%A4%EB%AA%A9%EB%A1%9C%20336"
   },
   "launch": {
     "navLabel": "2028 런칭",
