@@ -107,6 +107,16 @@
   .hero-ved { position: absolute; z-index: 7; right: var(--gutter); top: 136px; width: min(360px, 60vw); display: flex; flex-direction: column; gap: 6px; }
   .hero-ved .ed-inline { margin: 0; width: 100%; }
 
+  /* 아주 넓은 화면(가로 1920px 초과): 사진·영상이 끝없이 커지지 않게 1920px 폭으로 묶고, 양옆은 어둡게 풀어 줍니다 */
+  @media (min-width: 1921px) {
+    .hero .hero-img, .lp .lp-hero .bg { inset: 0 auto 0 50%; width: 1920px; transform: translateX(-50%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 9%, #000 91%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 9%, #000 91%, transparent 100%); }
+  }
+  /* 옆으로 넘기는 줄은 내용 폭 바로 바깥에서 서서히 사라지게 합니다 */
+  @media (min-width: 1700px) {
+    .row { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - var(--gutter)), transparent calc(100% - var(--gutter) + 140px)); mask-image: linear-gradient(90deg, #000 calc(100% - var(--gutter)), transparent calc(100% - var(--gutter) + 140px)); }
+  }
+
   /* 영상이 켜지면 제목 쪽을 한 번 더 어둡게 덮어 글자가 영상에 묻히지 않게 합니다 */
   .hero-shade { position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 1.4s ease;
     background: linear-gradient(90deg, #0b0b0bfa 0%, #0b0b0bea 24%, #0b0b0bb8 42%, #0b0b0b55 58%, #0b0b0b00 74%), linear-gradient(0deg, #0b0b0bcc 0%, #0b0b0b00 36%); }
