@@ -2,7 +2,7 @@ window.CONTENT = {
   "brand": "강주하 국어",
   "accent": "#e50914",
   "links": {
-    "online": "",
+    "online": "https://www.mimacstudy.com/tcher/eachTcherMain.ds?tcd=1109",
     "form": "https://script.google.com/macros/s/AKfycbymsOqHL6ADfYdVLmssxCYz8E_RxASEpvs5EImZSfuVDxjlubeYAr-rF8ZXCESm-SDj/exec",
     "phone": "0507-1441-8822"
   },
@@ -17,7 +17,7 @@ window.CONTENT = {
         "s": ""
       },
       {
-        "t": "12월 개강",
+        "t": "12월 8일 개강",
         "s": "box"
       },
       {
@@ -360,6 +360,7 @@ window.CONTENT = {
     "map": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%96%91%EC%B2%9C%EA%B5%AC%20%EC%98%A4%EB%AA%A9%EB%A1%9C%20336"
   },
   "launch": {
+    "hidden": true,
     "navLabel": "2028 런칭",
     "intro": [
       {
@@ -378,24 +379,32 @@ window.CONTENT = {
     "image": "images/launch-hero.webp",
     "kicker": "강주하 수능국어",
     "name": "강주하",
-    "slogan": "흔들리는 판도,\n국어의 기준을 다시 세우다.",
+    "slogan": "흔들리는 판도,\n국어의 기준을 새로 세우다.",
     "teaser": "",
     "teaserLabel": "티저 영상 보기",
     "proofEyebrow": "01 / 증명",
     "proofTitle": "현장에서 먼저\n검증했습니다",
-    "proofSub": "아래 칸에는 실제 실적만 넣어주세요. 지금은 자리만 잡아 둔 상태입니다.",
+    "proofSub": "",
     "proofs": [
       {
-        "label": "현장 강의",
-        "text": "실적을 입력하세요"
+        "label": "전공자가 알려주는",
+        "text": "수능 국어",
+        "note": "연세대학교 국어국문학과 졸업"
       },
       {
-        "label": "수강생",
-        "text": "실적을 입력하세요"
+        "label": "체계적 학습법이",
+        "text": "검증된 강의력",
+        "note": "現 강남 대성학원 출강\n前 강남하이퍼 목동관 / 의대관"
       },
       {
-        "label": "교재 · 콘텐츠",
-        "text": "실적을 입력하세요"
+        "label": "평가원 출제 경향을",
+        "text": "파악하는 전문성",
+        "note": "前 E**** 온라인 모의고사 검토 및 집필 (2021년 기준)\n前 대치동S 모의고사 1-10회 해설강의 진행"
+      },
+      {
+        "label": "현강생 80% Pick!",
+        "text": "압도적 수강률",
+        "note": "강남 하*** 목동 고등부 정규반 재원생 기준\n(2025년 3분기 6월~9월 기준 / 중복 제외)"
       }
     ],
     "declareImage": "images/launch-hero.webp",
@@ -455,11 +464,23 @@ window.CONTENT = {
       }
     ],
     "feature": {
-      "eyebrow": "첫 강좌 · 12월 개강",
+      "eyebrow": "첫 강좌 · 12월 8일 개강",
       "title": "시그널",
-      "desc": "평가원의 신호를 받다.\n교과서와 평가원을 잇는 첫 강의. 가장 중요한, 먼저 배우면 좋을 4개의 교과 성취 기준을 확립합니다.\n문학 읽기 기본 태도(시, 소설)와 독서 읽기 기본 태도(문장, 문단, 글)를 다룹니다.\n12강 · 8시간, 완강 상태로 런칭.",
-      "image": "",
-      "btn": "시그널 보러가기"
+      "desc": "본능을 깨우는 첫 번째 신호.\n교과서와 평가원을 잇는 첫 강의. 가장 중요한, 먼저 배우면 좋을 4개의 교과 성취 기준을 확립합니다.\n문학 읽기 기본 태도(시, 소설)와 독서 읽기 기본 태도(문장, 문단, 글)를 다룹니다.\n12강 · 8시간, 완강 상태로 런칭.",
+      "image": "images/cover-signal.webp",
+      "btn": "시그널 보러가기",
+      "probLabel": "YOUR PROBLEMS → OUR PROBLEMS",
+      "problems": [
+        {
+          "t": "지문은 읽었는데,\n선지는 망설임"
+        },
+        {
+          "t": "해설은 이해했는데,\n다음 문제는 다시 막힘"
+        },
+        {
+          "t": "평가원의 반복 신호를\n받지 못함"
+        }
+      ]
     },
     "ctaTitle": "현장과 온라인에서\n모두 만나보실 수 있습니다",
     "onsiteDesc": "목동에서 직접 듣는 수업.\n신청서를 남기면 데스크에서 연락드립니다.",
@@ -473,7 +494,44 @@ window.CONTENT = {
     "badge": "2028학년도 · 대성마이맥 신규 런칭",
     "ctaEyebrow": "변화의 순간, 새로운 국어가 시작된다.",
     "titleImage": "images/launch-title.webp",
-    "proofsHidden": true
+    "proofsHidden": false,
+    "std": {
+      "eyebrow": "새로운 수능 · 새로운 기준",
+      "title": "이제, 정답을 고르는\n기준이 필요합니다",
+      "sub": "무엇을 읽고, 어디서 판단하고, 왜 그 답을 선택하는지.\n새로운 국어의 기준, 강주하가 설계합니다.",
+      "items": [
+        {
+          "h": "읽는 기준",
+          "p": "핵심 정보와 문장 사이의\n관계를 선명하게 파악하는 읽기"
+        },
+        {
+          "h": "판단의 기준",
+          "p": "선지의 표현을 지문의 근거와\n하나씩 대조하는 판단"
+        },
+        {
+          "h": "복습의 기준",
+          "p": "틀린 이유를 다음 문제에서\n적용할 행동으로 바꾸는 복습"
+        }
+      ]
+    },
+    "timeline": {
+      "eyebrow": "03 / 출시 일정",
+      "title": "커리큘럼 출시\n타임라인",
+      "items": [
+        {
+          "date": "12.08",
+          "day": "화",
+          "tag": "GRAND OPEN",
+          "body": "[입문] 시그널 강의 출시 · 전차시 완강\n[입문] 시그널 교재 광클 이벤트 · 12/8~11 매일 오후 5시, 총 1000부"
+        },
+        {
+          "date": "12.23",
+          "day": "수 · 예정",
+          "tag": "SPURT",
+          "body": "[개념] 신드롬 교재 출시\n독서 / 작문 / 화법과 언어"
+        }
+      ]
+    }
   },
   "logo": "ZUHA",
   "logoSub": "강주하\n수능국어",

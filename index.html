@@ -690,6 +690,62 @@
   body.editing .lp .lp-feature [data-k] { outline-color: #fff7; }
   body.editing .lp .lp-feature [data-k]:focus { background: #fff2; }
   body.editing .lp-title { -webkit-text-fill-color: #fff; }
+
+  /* 런칭 페이지: 세 가지 기준 */
+  .lp-std { padding: clamp(90px, 14vh, 160px) var(--gutter) clamp(40px, 6vh, 70px); text-align: center; }
+  .lp-std .lp-sub { margin-inline: auto; }
+  .lp-std-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 60px; text-align: left; border-top: 1px solid #ffffff2e; }
+  .lp-std-it { position: relative; padding: 36px clamp(18px, 2.4vw, 34px) 40px; }
+  .lp-std-it + .lp-std-it { border-left: 1px solid #ffffff1f; }
+  .lp-std-it::before { content: ""; position: absolute; left: 0; top: -1px; width: 64px; height: 2px; background: var(--accent); box-shadow: 0 0 16px var(--accent); }
+  .lp-std-it .n { font-family: var(--serif); font-size: 14px; font-weight: 600; letter-spacing: .34em; color: var(--accent); }
+  .lp-std-it h3 { margin-top: 14px; font-family: var(--serif); font-weight: 900; font-size: clamp(24px, 2.5vw, 38px); letter-spacing: -0.02em; }
+  .lp-std-it p { margin-top: 14px; color: #cfc4c1; font-size: clamp(15px, 1.2vw, 17px); line-height: 1.8; white-space: pre-line; }
+
+  /* 런칭 페이지: 이력 카드 */
+  .lp .lp-proofs { grid-template-columns: repeat(4, 1fr); gap: 1px; background: #ffffff24; border: 1px solid #ffffff24; }
+  .lp .lp-proof { border: 0; border-radius: 0; padding: 38px 22px 40px; text-align: center; background: linear-gradient(180deg, #0b0506 38%, #2b0609 100%); }
+  .lp-proof .no { display: grid; place-items: center; width: 38px; height: 38px; margin: 0 auto 20px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 18px; font-weight: 800; box-shadow: 0 0 24px #e5091499; }
+  .lp .lp-proof .lb { font-size: 15px; font-weight: 500; letter-spacing: 0; color: #f1e6e3; }
+  .lp .lp-proof .tx { margin-top: 6px; font-family: var(--serif); font-weight: 900; font-size: clamp(21px, 1.9vw, 29px); letter-spacing: -0.02em; color: var(--accent); text-shadow: 0 0 26px #e5091466; }
+  .lp-proof .nt { margin-top: 24px; padding-top: 20px; border-top: 1px solid #ffffff1f; font-size: 14px; line-height: 1.75; color: #c9bebb; white-space: pre-line; }
+  .lp .lp-proofs + .rc-grid { margin-top: clamp(48px, 7vh, 80px); }
+
+  /* 런칭 페이지: 출시 일정 */
+  .lp-tl { padding-top: 0; }
+  .lp-tl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 clamp(24px, 4vw, 64px); margin-top: 70px; padding-top: 38px; border-top: 1px solid #ffffff3d; }
+  .lp-tl-it { position: relative; }
+  .lp-tl-it::before { content: ""; position: absolute; left: 0; top: -45px; width: 13px; height: 13px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 6px #e5091433, 0 0 24px var(--accent); }
+  .lp-tl-it .dt { display: flex; align-items: baseline; gap: 12px; }
+  .lp-tl-it .dt b { font-family: var(--serif); font-weight: 900; font-size: clamp(38px, 4.6vw, 68px); letter-spacing: -0.02em; line-height: 1; }
+  .lp-tl-it .dt small { font-size: 15px; color: #c9bebb; letter-spacing: .08em; }
+  .lp-tl-it .tg { display: block; margin-top: 16px; font-size: 13px; font-weight: 800; letter-spacing: .34em; color: var(--accent); }
+  .lp-tl-it .bd { margin-top: 16px; font-size: clamp(15px, 1.25vw, 17px); line-height: 1.95; color: #e2d6d3; white-space: pre-line; }
+
+  /* 런칭 페이지: 교재 표지와 고민 목록 */
+  .lp .lp-feature.has-cover .ph { aspect-ratio: 900 / 1273; width: min(100%, 360px); justify-self: center; overflow: visible; isolation: isolate; background: none; border-radius: 0; }
+  .lp .lp-feature.has-cover .ph::before { content: ""; position: absolute; inset: -16% -34%; z-index: -1; background: radial-gradient(closest-side, #e5091466, #e5091400); }
+  .lp .lp-feature.has-cover .ph img { border-radius: 2px; box-shadow: 0 34px 80px #000000cc, 0 0 0 1px #ffffff14; }
+  .lp-prob { margin-top: 26px; }
+  .lp-prob .pl { display: block; font-family: var(--serif); font-size: 14px; font-weight: 600; letter-spacing: .2em; color: #e3bdb6; }
+  .lp-prob ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .lp-prob li { position: relative; display: grid; place-items: center; padding: 16px 10px; border: 1px solid #ffffff1f; border-radius: 4px; background: #ffffff0d; text-align: center; font-size: 14px; line-height: 1.6; color: #cfc4c1; white-space: pre-line; }
+
+  @media (max-width: 1000px) {
+    .lp .lp-proofs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 700px) {
+    .lp-std-grid { grid-template-columns: 1fr; }
+    .lp-std-it { padding: 28px 0 30px; }
+    .lp-std-it + .lp-std-it { border-left: 0; border-top: 1px solid #ffffff1f; }
+    .lp-std-it + .lp-std-it::before { display: none; }
+    .lp .lp-proof { padding: 28px 12px 30px; }
+    .lp-tl-grid { grid-template-columns: 1fr; gap: 44px; margin-top: 44px; padding: 4px 0 4px 28px; border-top: 0; border-left: 1px solid #ffffff3d; }
+    .lp-tl-it::before { left: -35px; top: 12px; }
+    .lp-prob ul { grid-template-columns: 1fr; }
+    .lp-prob .pl { font-size: 12px; letter-spacing: .1em; white-space: nowrap; }
+    .lp .lp-feature.has-cover .ph { width: min(64%, 260px); }
+  }
   @media (max-width: 820px) {
     /* 사진은 위쪽에, 글자는 그 아래에 둬서 얼굴을 가리지 않게 합니다. 버튼은 화면 아래 고정 버튼이 대신합니다 */
     .lp-hero { display: block; text-align: center; padding: 50svh var(--gutter) 110px; min-height: 100svh; }
@@ -1042,13 +1098,15 @@
   const ytId = u => (String(u || "").match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/) || [])[1];
   const thumb = it => it.image || (ytId(it.link) ? `https://i.ytimg.com/vi/${ytId(it.link)}/hqdefault.jpg` : "");
   // 화면 종류: 글 읽기("post:글번호"), 런칭 페이지("launch"), 그 밖에는 메인(null)
-  const route = () => { const m = location.hash.match(/^#\/post\/(.+)$/); return m ? "post:" + decodeURIComponent(m[1]) : location.hash === "#/launch" ? "launch" : location.hash === "#/privacy" ? "privacy" : null; };
+  // 런칭 페이지는 content.js 의 launch.hidden 이 true 이면 메뉴와 주소에서 모두 빠집니다
+  const launchOn = () => !!C.launch && !C.launch.hidden;
+  const route = () => { const m = location.hash.match(/^#\/post\/(.+)$/); return m ? "post:" + decodeURIComponent(m[1]) : location.hash === "#/launch" && launchOn() ? "launch" : location.hash === "#/privacy" ? "privacy" : null; };
 
   const navView = () => `
 <header class="nav" id="nav">
   <a class="logo" href="#top" aria-label="${esc(C.brand)}">${C.logoImage ? `<img class="logo-img" src="${esc(C.logoImage)}" alt="${esc(C.logo)}"${Number(C.logoH) ? ` style="--lh:${Number(C.logoH)}px"` : ""}>` : T("logo", "b", "zuha", "로고")}</a>
   <nav class="nav-links" id="nav-links">
-    ${route() ? `<a href="#top">홈</a>` : ""}<a href="#preview">${esc(C.previews.title)}</a>${EDIT || !C.posts.hidden ? `<a href="#thoughts">${esc(C.posts.title)}</a>` : ""}${C.resources && !C.resources.hidden ? `<a href="#resources">${esc(C.resources.title)}</a>` : ""}<a href="#onsite">${esc(C.onsite.title)}</a><a href="#episodes">${esc(C.episodes.title)}</a>${C.launch ? `<a class="hot" href="#/launch">${esc(C.launch.navLabel)}</a>` : ""}<a class="m-only" href="#reviews">${esc(C.reviews.title)}</a><a class="m-only" href="#about">강사 소개</a>
+    ${route() ? `<a href="#top">홈</a>` : ""}<a href="#preview">${esc(C.previews.title)}</a>${EDIT || !C.posts.hidden ? `<a href="#thoughts">${esc(C.posts.title)}</a>` : ""}${C.resources && !C.resources.hidden ? `<a href="#resources">${esc(C.resources.title)}</a>` : ""}<a href="#onsite">${esc(C.onsite.title)}</a><a href="#episodes">${esc(C.episodes.title)}</a>${launchOn() ? `<a class="hot" href="#/launch">${esc(C.launch.navLabel)}</a>` : ""}<a class="m-only" href="#reviews">${esc(C.reviews.title)}</a><a class="m-only" href="#about">강사 소개</a>
   </nav>
   <a class="nav-cta ghost" href="#onsite">현장 수강 신청</a>
   <a class="nav-cta" ${onlineHref()}>인강 보러가기</a>
@@ -1153,14 +1211,26 @@
     ${ADD("launch.intro", "선언 추가", "wide")}
   </section>
 
+  ${C.launch.std ? `<section class="lp-std">
+    <div class="rv">
+      ${T("launch.std.eyebrow", "span", "lp-eyebrow", "소제목")}
+      ${T("launch.std.title", "h2", "lp-h", "제목", true)}
+      ${EDIT || C.launch.std.sub ? T("launch.std.sub", "p", "lp-sub", "설명", true) : ""}
+    </div>
+    <div class="lp-std-grid rv">
+      ${each("launch.std.items", (p, i) => `<div class="lp-std-it">${CTL("launch.std.items", i)}<span class="n">${String(i + 1).padStart(2, "0")}</span>${T(`${p}.h`, "h3", "", "기준")}${T(`${p}.p`, "p", "", "설명", true)}</div>`)}
+      ${ADD("launch.std.items", "기준 추가")}
+    </div>
+  </section>` : ""}
+
   <section class="lp-sec">
     <div class="rv">
       ${T("launch.proofEyebrow", "span", "lp-eyebrow", "소제목")}
       ${T("launch.proofTitle", "h2", "lp-h", "제목", true)}
-      ${EDIT || !C.launch.proofsHidden ? T("launch.proofSub", "p", "lp-sub", "설명", true) : ""}
+      ${EDIT || (!C.launch.proofsHidden && C.launch.proofSub) ? T("launch.proofSub", "p", "lp-sub", "설명", true) : ""}
     </div>
     ${EDIT || !C.launch.proofsHidden ? `<div class="lp-proofs rv">
-      ${each("launch.proofs", (p, i) => `<div class="lp-proof">${CTL("launch.proofs", i)}${T(`${p}.label`, "span", "lb", "구분")}${T(`${p}.text`, "p", "tx", "내용", true)}</div>`)}
+      ${each("launch.proofs", (p, i) => `<div class="lp-proof">${CTL("launch.proofs", i)}<span class="no">${i + 1}</span>${T(`${p}.label`, "span", "lb", "윗줄")}${T(`${p}.text`, "p", "tx", "강조 문구", true)}${EDIT || get(`${p}.note`) ? T(`${p}.note`, "p", "nt", "근거", true) : ""}</div>`)}
       ${ADD("launch.proofs", "항목 추가")}
     </div>` : ""}
     ${C.reviews.items.length
@@ -1178,11 +1248,31 @@
 
   ${curriSection()}
 
-  <section class="lp-feature">
+  ${C.launch.timeline ? `<section class="lp-sec lp-tl">
+    <div class="rv">
+      ${T("launch.timeline.eyebrow", "span", "lp-eyebrow", "소제목")}
+      ${T("launch.timeline.title", "h2", "lp-h", "제목", true)}
+    </div>
+    <div class="lp-tl-grid rv">
+      ${each("launch.timeline.items", (p, i) => `<div class="lp-tl-it">${CTL("launch.timeline.items", i)}
+        <p class="dt">${T(`${p}.date`, "b", "", "날짜")}${T(`${p}.day`, "small", "", "요일")}</p>
+        ${T(`${p}.tag`, "span", "tg", "구분")}
+        ${T(`${p}.body`, "p", "bd", "내용", true)}
+      </div>`)}
+      ${ADD("launch.timeline.items", "일정 추가")}
+    </div>
+  </section>` : ""}
+
+  <section class="lp-feature${C.launch.feature.image ? " has-cover" : ""}">
     <div class="ph rv">${IMG("launch.feature.image")}${IB("launch.feature.image")}</div>
     <div class="rv">
       ${T("launch.feature.eyebrow", "span", "lp-eyebrow", "소제목")}
       ${T("launch.feature.title", "h2", "lp-h", "강좌 이름", true)}
+      ${C.launch.feature.problems ? `<div class="lp-prob">
+        ${T("launch.feature.probLabel", "span", "pl", "소제목")}
+        <ul>${each("launch.feature.problems", (p, i) => `<li>${CTL("launch.feature.problems", i)}${T(`${p}.t`, "span", "", "고민", true)}</li>`)}</ul>
+        ${ADD("launch.feature.problems", "고민 추가")}
+      </div>` : ""}
       ${T("launch.feature.desc", "p", "lp-sub", "설명", true)}
       <a class="btn btn-white" ${onlineHref()}>${T("launch.feature.btn")}</a>
     </div>
@@ -1404,7 +1494,7 @@
       <a class="btn btn-accent" href="#onsite">${T("hero.btn1")}</a>
       <a class="btn btn-ghost" ${onlineHref()}><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg>${T("hero.btn2")}</a>
     </div>
-    ${C.launch ? `<a class="more-link" href="#/launch">${esc(C.launch.navLabel)} 페이지 보기 →</a>` : ""}
+    ${launchOn() ? `<a class="more-link" href="#/launch">${esc(C.launch.navLabel)} 페이지 보기 →</a>` : ""}
   </div>
 </section>
 
