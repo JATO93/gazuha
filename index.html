@@ -890,8 +890,9 @@
     .logo .zuha { font-size: 28px; }
     .logo .logo-img { height: calc(var(--lh, 30px) * .8); margin-block: calc((24px - var(--lh, 30px) * .8) / 2); }
     .logo .logo-sub { display: none; }
-    .nav-cta.ghost { display: none; }
-    .nav-cta { margin-left: auto !important; }
+    /* 좁은 화면 상단에는 현장 수강 신청만 둡니다. 인강 버튼은 첫 화면과 하단 고정 바에 있습니다 */
+    .nav-cta.ghost { margin-left: auto; }
+    .nav-cta + .nav-cta { display: none; }
     .th-grid, .pn { grid-template-columns: 1fr; }
     .hero-shade { display: none; }
     .res { grid-template-columns: 52px 1fr; gap: 10px 12px; }
@@ -1115,8 +1116,8 @@
   const dockView = () => `
 <footer>${T("footer", "span", "", "하단 문구")}${C.privacy ? `<a class="ft-link" href="#/privacy">${esc(C.privacy.title)}</a>` : ""}</footer>
 <div class="dock">
-  <a class="btn btn-ghost" href="#onsite">현장 수강 신청</a>
-  <a class="btn btn-accent" ${onlineHref()}>${esc(C.hero.btn2)}</a>
+  <a class="btn btn-accent" href="#onsite">현장 수강 신청</a>
+  <a class="btn btn-ghost" ${onlineHref()}>${esc(C.hero.btn2)}</a>
 </div>`;
 
   // 주하쌤의 생각: 글 카드
